@@ -15,7 +15,7 @@ jobs:
         with:
           file: .mise.toml
           field: tools.golang
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version: '${{ steps.get-golang-version.outputs.value }}'
       - name: Get golangci-lint version from .mise.toml
