@@ -2,7 +2,7 @@ module github.com/inverse/git-pair
 
 go 1.24
 
-toolchain go1.24.6
+toolchain go1.27.5
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.7
