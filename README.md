@@ -11,11 +11,6 @@ It leverages the template feature of git by allowing you to easily managed repo 
 
 ## Installation
 
-### MacOS
-```bash
-brew install inverse/homebrew-tap/git-pair
-```
-
 ### Arch:
 ```bash
 yay -S git-pair-bin
