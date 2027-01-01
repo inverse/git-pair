@@ -5,7 +5,6 @@ go 1.26
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.7
 	github.com/urfave/cli/v2 v2.27.7
-	github.com/urfave/cli/v3 v3.17.1
 )
 
 require (

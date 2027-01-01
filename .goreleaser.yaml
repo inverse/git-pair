@@ -14,7 +14,7 @@ builds:
     ldflags:
       - -s -w -X {{.Env.PROJECT}}/internal/diagnostics.Version={{.Version}} -X {{.Env.PROJECT}}/internal/diagnostics.Commit={{.Commit}} -X {{.Env.PROJECT}}/internal/diagnostics.BuildDate={{.Date}}
 archives:
-  - format: tar.gz
+  - formats: [tar.gz]
     name_template: >-
       {{ .ProjectName }}_
       {{- title .Os }}_
@@ -23,7 +23,7 @@ archives:
       {{- else }}{{ .Arch }}{{ end }}
     format_overrides:
     - goos: windows
-      format: zip
+      formats: [zip]
 aurs:
   - name: git-pair-bin
     description: 'A simple CLI app to make it easier for pairing for co-authoring commits'
