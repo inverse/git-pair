@@ -55,7 +55,7 @@ jobs:
           version: '${{ steps.get-goreleaser-version.outputs.value }}'
           args: release --clean
         env:
-          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROJECT: github.com/inverse/git-pair
           AUR_KEY: ${{ secrets.AUR_KEY }}
       - name: Upload rpm and apt binaries

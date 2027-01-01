@@ -40,17 +40,6 @@ aurs:
     package: |-
       install -Dm755 "./git-pair" "$pkgdir/usr/bin/git-pair"
       install -Dm644 "./LICENSE" "$pkgdir/usr/share/licenses/git-pair/LICENSE"
-brews:
-  - name: git-pair
-    repository:
-      owner: inverse
-      name: homebrew-tap
-    directory: Formula
-    description: 'A simple CLI app to make it easier for pairing for co-authoring commits'
-    homepage: 'https://github.com/inverse/git-pair/'
-    license: MIT
-    test: |
-      system "#{bin}/git-pair --version"
 nfpms:
   - package_name: git-pair
     vendor: inverse
