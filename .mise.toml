@@ -2,5 +2,5 @@
 golang = "1.24.6"
 golangci-lint = "2.3.1"
 goreleaser = "2.5.0"
-nfpm = "2.41.1"
+nfpm = "2.49.2"
 task = "3.40.1"
